@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Verified public engineering portfolio projects and honest development status.">
+  <title>Deepak | Engineering portfolio</title>
+  <link rel="stylesheet" href="Home.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="masthead">
+    <div class="brand">DB <span> / </span> ENGINEERING PORTFOLIO</div>
+    <nav aria-label="Primary"><a href="#projects">Projects</a><a href="#notes">About this portfolio</a><a href="https://github.com/Deepak-cell311">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">PUBLIC PROJECTS · SOURCE-FIRST</p>
+      <h1 id="hero-title">Building software<br><span>with evidence.</span></h1>
+      <p class="intro">Explore practical full-stack, backend, mobile and DevOps portfolio projects. Each project links to public source; work in progress and demo limitations are clearly labeled.</p>
+      <a class="cta" href="#projects">Browse projects <span aria-hidden="true">↓</span></a>
+      <p class="as-of">Status snapshot · 28 December 2026</p>
+    </section>
+    <section id="projects" aria-labelledby="project-title">
+      <div class="section-heading"><div><p class="eyebrow">THE DIRECTORY</p><h2 id="project-title">Selected work</h2></div><p>9 projects · transparent release status</p></div>
+      <form id="filters" class="filters" hidden>
+        <label for="search">Search projects<input id="search" type="search" autocomplete="off" placeholder="Try Python, mobile, Redis…"></label>
+        <label for="category">Filter category<select id="category"><option value="all">All projects</option><option value="ai">AI / ML</option><option value="fullstack">Full stack</option><option value="backend">Backend</option><option value="mobile">Mobile</option><option value="devops">DevOps</option></select></label>
+        <button type="reset">Clear filters</button>
+      </form>
+      <p id="result-count" class="count" role="status" aria-live="polite">Showing 9 projects</p>
+      <div class="grid">
+<article class="card" data-project data-category="ai fullstack devops">
+  <div class="card-top"><span class="index">01</span><span class="category">AI · Full stack</span></div>
+  <h2>PharmaChange AI</h2>
+  <p class="status">Live portfolio demo; beta local</p>
+  <p class="description">Fictional pharmaceutical change-impact assessment. Live 0.1; organization and controlled review beta prepared locally, not deployed.</p>
+  <p class="stack">Next.js, Python, PostgreSQL, Redis, Docker, CI/CD</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Pharmachange-ai">Source code <span aria-hidden="true">↗</span></a> · <a href="https://pharmachange-ai.onrender.com">Portfolio demo <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack">
+  <div class="card-top"><span class="index">02</span><span class="category">Wellbeing · Full stack</span></div>
+  <h2>CoveMind</h2>
+  <p class="status">Hosted demo verified</p>
+  <p class="description">Wellbeing portfolio prototype with scoped demo accounts. Clinical or AI effectiveness is not verified.</p>
+  <p class="stack">Next.js, Express, PostgreSQL</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/CoveMind">Frontend source <span aria-hidden="true">↗</span></a> · <a href="https://github.com/Deepak-cell311/CalmPath-AI-Backend">Backend source <span aria-hidden="true">↗</span></a> · <a href="https://calm-path-ai.vercel.app/">Portfolio demo <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack devops">
+  <div class="card-top"><span class="index">03</span><span class="category">Full stack · Recommendations</span></div>
+  <h2>StreamShelf</h2>
+  <p class="status">Merged baseline; hosting upgrade pending</p>
+  <p class="description">Fictional media catalog and local rule-based recommendations; no real streaming or trained AI.</p>
+  <p class="stack">Python, SQLite, FastAPI candidate</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Netflix-clone-website">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="backend">
+  <div class="card-top"><span class="index">04</span><span class="category">Backend</span></div>
+  <h2>Book Store API</h2>
+  <p class="status">Security fixes merged; dependency PR pending</p>
+  <p class="description">Account and book ownership isolation; mongoose upgrade awaits host compatibility.</p>
+  <p class="stack">Node.js, Express, MongoDB</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Book-Store-Backend">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="mobile backend">
+  <div class="card-top"><span class="index">05</span><span class="category">Mobile</span></div>
+  <h2>Ride booking demo</h2>
+  <p class="status">Merged; device build unverified</p>
+  <p class="description">Simulated rides and optional platform-specific map configuration; no real ride or payment.</p>
+  <p class="stack">React Native, Expo, Express</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Uber-React-Native">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack backend">
+  <div class="card-top"><span class="index">06</span><span class="category">Full stack</span></div>
+  <h2>College Management</h2>
+  <p class="status">PR preview passed; release pending</p>
+  <p class="description">Scoped administrator changes, authenticated destructive operations; coordinated backend deployment pending.</p>
+  <p class="stack">React, Express, MongoDB</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/College-Management-System">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack backend">
+  <div class="card-top"><span class="index">07</span><span class="category">Full stack</span></div>
+  <h2>GearUp Car Hire</h2>
+  <p class="status">PR; Vercel failed</p>
+  <p class="description">Scoped demo booking/history security changes prepared and locally tested.</p>
+  <p class="stack">React, Express, MongoDB</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/GearUp-Car-Hire">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack backend">
+  <div class="card-top"><span class="index">08</span><span class="category">Full stack</span></div>
+  <h2>Educatsy</h2>
+  <p class="status">PR; Vercel failed</p>
+  <p class="description">Retires unsafe email-only password reset, protects password hashes. Hosted update pending.</p>
+  <p class="stack">React, Express, MongoDB</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Educatsy">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="card" data-project data-category="fullstack backend">
+  <div class="card-top"><span class="index">09</span><span class="category">Full stack</span></div>
+  <h2>Fund-Raising</h2>
+  <p class="status">PR; Vercel failed</p>
+  <p class="description">Privacy-safe simulation candidate. No real donations or customer payment processing.</p>
+  <p class="stack">React, Vite, Express</p>
+  <div class="links"><a href="https://github.com/Deepak-cell311/Fund-Raising">Source code <span aria-hidden="true">↗</span></a></div>
+</article>
+      </div>
+      <p id="empty" class="empty" hidden>No projects match. Try another search or clear the filters.</p>
+    </section>
+    <section id="notes" class="notes" aria-labelledby="note-title">
+      <p class="eyebrow">PORTFOLIO PRINCIPLES</p>
+      <h2 id="note-title">Source, tests, honest status.</h2>
+      <p>These are personal learning and demonstration projects, not commissioned enterprise products. Source links are the reference for code and test evidence. A successful local test is not the same as a verified production deployment. No real health, payment, employer or customer data should be entered into these demonstration apps.</p>
+      <p>There is no contact form that pretends to send a message. To explore the work, use the public <a href="https://github.com/Deepak-cell311">GitHub profile</a>.</p>
+    </section>
+  </main>
+  <footer>Engineering portfolio template · made with HTML, CSS and JavaScript</footer>
+</body>
+</html>
